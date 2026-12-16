@@ -4,9 +4,11 @@
  * Einrichtung (einmalig):
  *   1. Google Tabelle "Website-Anfragen" anlegen.
  *   2. Erweiterungen → Apps Script, diesen Code komplett einfügen, speichern.
- *   3. Bereitstellen → Neue Bereitstellung → Typ "Web-App"
+ *   3. Oben die Funktion "einrichten" wählen → Ausführen → Berechtigungen bestätigen.
+ *      (Merkt sich die Tabelle und schickt eine Bestätigungsmail.)
+ *   4. Bereitstellen → Neue Bereitstellung → Typ "Web-App"
  *        Ausführen als: Ich   ·   Zugriff: Jeder
- *   4. Berechtigungen bestätigen, Web-App-URL kopieren.
+ *      Bei Code-Änderungen: Bereitstellungen verwalten → Bearbeiten → Version "Neue Version".
  *
  * Es werden KEINE Mails an Absender verschickt, nur eine Benachrichtigung an den Inhaber.
  */
@@ -17,6 +19,25 @@ var MAX_LAENGE = 1000;
 var MIN_DAUER_MS = 3000;          // schneller ausgefüllt = Bot
 var MAX_PRO_STUNDE = 30;          // Schutz vor Massen-Einsendungen
 var AUFBEWAHRUNG_TAGE = 183;      // ca. 6 Monate, siehe Datenschutzerklärung
+
+// Einmal im Editor ausführen: merkt sich die Tabelle (im Web-App-Aufruf gibt es keine "aktive" Tabelle),
+// legt das Blatt an und holt alle Berechtigungen ein (Tabelle + Mail).
+function einrichten() {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  if (!ss) throw new Error('Bitte das Skript über die Tabelle öffnen: Erweiterungen → Apps Script');
+  PropertiesService.getScriptProperties().setProperty('TABELLE_ID', ss.getId());
+  blattHolen();
+  MailApp.sendEmail(Session.getEffectiveUser().getEmail(), 'Anfrageformular eingerichtet',
+    'Das Anfrageformular von buerohelfer.com ist jetzt mit dieser Tabelle verbunden:\n' + ss.getUrl());
+}
+
+function tabelle() {
+  var id = PropertiesService.getScriptProperties().getProperty('TABELLE_ID');
+  if (id) return SpreadsheetApp.openById(id);
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  if (!ss) throw new Error('Tabelle unbekannt: bitte einmal die Funktion "einrichten" ausführen');
+  return ss;
+}
 
 function doGet() {
   return ContentService.createTextOutput('ok');
@@ -59,7 +80,7 @@ function doPost(e) {
     return antwort(true);
   } catch (err) {
     console.error(err);
-    return antwort(false, 'fehler');
+    return antwort(false, 'fehler: ' + String(err && err.message || err).slice(0, 200));
   }
 }
 
@@ -73,7 +94,7 @@ function sicher(v) {
 }
 
 function blattHolen() {
-  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var ss = tabelle();
   var blatt = ss.getSheetByName(BLATT);
   if (!blatt) {
     blatt = ss.insertSheet(BLATT);
@@ -107,7 +128,7 @@ function benachrichtigen(a) {
     'Nachricht:',
     a.nachricht || '–',
     '',
-    'Alle Anfragen: ' + SpreadsheetApp.getActiveSpreadsheet().getUrl()
+    'Alle Anfragen: ' + tabelle().getUrl()
   ];
   var opt = {};
   if (a.email) opt.replyTo = a.email;
