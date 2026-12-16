@@ -27,7 +27,7 @@
       <a href="#leistungen">Leistungen</a>
       <a href="#arbeitsweise">Arbeitsweise</a>
       <a href="#ueber-mich">Über mich</a>
-      <a class="btn small ghost js-booking" href="https://calendar.app.google/YPcUi7GGmDrryeUG8" target="_blank" rel="noopener"><span class="long">Gespräch vereinbaren</span><span class="short">Termin</span></a>
+      <a class="btn small ghost" href="#anfrage"><span class="long">Erstgespräch anfragen</span><span class="short">Anfragen</span></a>
     </nav>
   </div>
 </header>
@@ -41,10 +41,10 @@
       <h1>Routinearbeit im Büro, <em>sauber automatisiert.</em></h1>
       <p class="lead">Ich richte Abläufe ein, die Anfragen, Angebote, Termine und Rechnungen für Sie vorbereiten. Dafür nutze ich die Programme, die Sie schon haben. Was am Ende rausgeht, entscheiden weiterhin Sie.</p>
       <div class="actions">
-        <a class="btn js-booking" href="https://calendar.app.google/YPcUi7GGmDrryeUG8" target="_blank" rel="noopener">Erstgespräch vereinbaren <span class="arrow">→</span></a>
+        <a class="btn" href="#anfrage">Erstgespräch anfragen <span class="arrow">→</span></a>
         <a class="textlink" href="#beispiel">Wie das aussieht</a>
       </div>
-      <div class="fine">15 Minuten, per Telefon oder Video. Kostenlos und unverbindlich.</div>
+      <div class="fine">Rückruf oder Antwort per E-Mail, ganz wie es Ihnen passt. Kostenlos und unverbindlich.</div>
     </div>
 
     <div class="flow" aria-label="Beispiel eines automatisierten Ablaufs">
@@ -152,7 +152,7 @@
         <h3>Erstgespräch</h3>
         <p>Wir sprechen über Ihren Büroalltag und darüber, wo am meisten Zeit verloren geht.</p>
         <ul>
-          <li>15 Minuten per Telefon oder Video</li>
+          <li>15 Minuten am Telefon, zu einer Zeit, die Ihnen passt, oder schriftlich per E-Mail</li>
           <li>Eine erste ehrliche Einschätzung, auch wenn sie lautet, dass es sich nicht lohnt</li>
         </ul>
         <div class="meta">Kostenlos und unverbindlich</div>
@@ -187,19 +187,49 @@
   </div>
 </section>
 
-<section id="termin" class="alt">
+<section id="anfrage" class="alt">
   <div class="wrap contact">
     <div class="reveal">
       <div class="kicker">Kontakt</div>
-      <h2>Lassen Sie uns 15 Minuten sprechen.</h2>
-      <p>Suchen Sie sich einen freien Termin aus. Im Gespräch finden wir heraus, ob und wo sich eine Automatisierung für Ihren Betrieb lohnt. Danach entscheiden Sie in Ruhe.</p>
+      <h2>Erstgespräch anfragen</h2>
+      <p>Hinterlassen Sie kurz Ihre Angaben. Ich rufe Sie zu Ihrer bevorzugten Zeit zurück oder antworte per E-Mail, je nachdem, was Ihnen lieber ist. Sie hören innerhalb von 2 Werktagen von mir.</p>
+      <div class="direct">
+        <div class="row"><span>Telefon</span><a href="tel:+491604009845">0160 4009845</a></div>
+        <div class="row"><span>E-Mail</span><a href="mailto:max.otto@buerohelfer.com">max.otto@buerohelfer.com</a></div>
+        <div class="row"><span>Standort</span><b>Berlin</b></div>
+      </div>
     </div>
-    <div class="contact-card reveal">
-      <div class="row"><span>Telefon</span><a href="tel:+491604009845">0160 4009845</a></div>
-      <div class="row"><span>E-Mail</span><a href="mailto:max.otto@buerohelfer.com">max.otto@buerohelfer.com</a></div>
-      <div class="row"><span>Standort</span><b>Berlin</b></div>
-      <a class="btn js-booking" href="https://calendar.app.google/YPcUi7GGmDrryeUG8" target="_blank" rel="noopener">Termin auswählen <span class="arrow">→</span></a>
-    </div>
+
+    <form class="contact-card anfrage reveal" id="anfrage-form" data-endpoint="" method="post">
+      <fieldset class="weg">
+        <legend>Wie soll ich mich melden?</legend>
+        <label class="choice"><input type="radio" name="kontaktweg" value="rueckruf" checked><span><b>Bitte zurückrufen</b><small>zu einer Zeit, die Ihnen passt</small></span></label>
+        <label class="choice"><input type="radio" name="kontaktweg" value="email"><span><b>Lieber per E-Mail</b><small>Antwort schriftlich</small></span></label>
+      </fieldset>
+
+      <div class="fields">
+        <label><span class="lbl">Name</span><input name="name" autocomplete="name" maxlength="200" required></label>
+        <label><span class="lbl">Betrieb</span><input name="betrieb" autocomplete="organization" maxlength="200" required></label>
+        <label><span class="lbl">Telefon <span class="opt" data-opt="telefon">(optional)</span></span><input name="telefon" type="tel" autocomplete="tel" maxlength="60"></label>
+        <label><span class="lbl">E-Mail <span class="opt" data-opt="email">(optional)</span></span><input name="email" type="email" autocomplete="email" maxlength="200"></label>
+        <label class="wide" data-nur="rueckruf"><span class="lbl">Am besten erreichbar</span>
+          <select name="erreichbarkeit">
+            <option value="egal">egal</option>
+            <option value="vormittags (8–12 Uhr)">vormittags (8–12 Uhr)</option>
+            <option value="mittags (12–14 Uhr)">mittags (12–14 Uhr)</option>
+            <option value="nachmittags (14–18 Uhr)">nachmittags (14–18 Uhr)</option>
+          </select>
+        </label>
+        <label class="wide"><span class="lbl">Worum geht es? <span class="opt">(optional)</span></span><textarea name="nachricht" rows="3" maxlength="1000" placeholder="z. B. Anfragen kosten uns abends viel Zeit"></textarea></label>
+      </div>
+
+      <div class="hp" aria-hidden="true"><label>Website<input name="firma_web" tabindex="-1" autocomplete="off"></label></div>
+
+      <button class="btn" type="submit">Anfrage senden <span class="arrow">→</span></button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+      <p class="form-hint">Ihre Angaben verwende ich nur, um Ihre Anfrage zu beantworten. Mehr dazu in der <a href="datenschutz.html#anfrageformular">Datenschutzerklärung</a>.</p>
+      <noscript><p class="form-hint">Das Formular benötigt JavaScript. Erreichen Sie mich gern direkt per Telefon oder E-Mail.</p></noscript>
+    </form>
   </div>
 </section>
 
@@ -220,6 +250,60 @@
       entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
     }, { rootMargin: '0px 0px -8% 0px' });
     els.forEach(function (e) { io.observe(e); });
+  })();
+
+  (function () {
+    var form = document.getElementById('anfrage-form');
+    if (!form) return;
+    var t0 = Date.now();
+    var tel = form.elements.telefon, mail = form.elements.email;
+    var status = form.querySelector('.form-status');
+    var btn = form.querySelector('button[type=submit]');
+
+    function weg() { return form.querySelector('input[name=kontaktweg]:checked').value; }
+    function update() {
+      var r = weg() === 'rueckruf';
+      tel.required = r; mail.required = !r;
+      form.querySelector('[data-opt=telefon]').hidden = r;
+      form.querySelector('[data-opt=email]').hidden = !r;
+      form.querySelector('[data-nur=rueckruf]').hidden = !r;
+    }
+    form.querySelectorAll('input[name=kontaktweg]').forEach(function (el) { el.addEventListener('change', update); });
+    update();
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!form.reportValidity()) return;
+      var data = new URLSearchParams(new FormData(form));
+      data.set('dauer', String(Date.now() - t0));
+      var endpoint = form.getAttribute('data-endpoint');
+
+      if (!endpoint) {   // Ersatz, solange das Formular noch nicht angebunden ist
+        var r = weg() === 'rueckruf';
+        var body = 'Gewünscht: ' + (r ? 'Rückruf (' + data.get('erreichbarkeit') + ')' : 'Antwort per E-Mail') +
+          '\nName: ' + data.get('name') + '\nBetrieb: ' + data.get('betrieb') +
+          '\nTelefon: ' + data.get('telefon') + '\nE-Mail: ' + data.get('email') + '\n\n' + data.get('nachricht');
+        location.href = 'mailto:max.otto@buerohelfer.com?subject=' + encodeURIComponent('Anfrage Erstgespräch – ' + data.get('betrieb')) +
+          '&body=' + encodeURIComponent(body);
+        return;
+      }
+
+      var gewaehlt = weg();
+      btn.disabled = true;
+      status.className = 'form-status';
+      status.textContent = 'Wird gesendet …';
+      fetch(endpoint, { method: 'POST', mode: 'no-cors', body: data })
+        .then(function () {
+          form.classList.add('sent');
+          form.innerHTML = '<div class="thanks"><h3>Danke, Ihre Anfrage ist angekommen.</h3>' +
+            '<p>Ich melde mich innerhalb von 2 Werktagen ' + (gewaehlt === 'rueckruf' ? 'telefonisch' : 'per E-Mail') + ' bei Ihnen.</p></div>';
+        })
+        .catch(function () {
+          btn.disabled = false;
+          status.className = 'form-status error';
+          status.innerHTML = 'Das hat leider nicht geklappt. Bitte rufen Sie kurz an (<a href="tel:+491604009845">0160 4009845</a>) oder schreiben Sie an <a href="mailto:max.otto@buerohelfer.com">max.otto@buerohelfer.com</a>.';
+        });
+    });
   })();
 </script>
 </body>
