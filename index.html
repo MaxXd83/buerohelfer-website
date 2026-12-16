@@ -3,30 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bürohelfer – Büroarbeit automatisieren für Handwerksbetriebe in Berlin</title>
-  <meta name="description" content="Max Otto automatisiert Routinearbeit im Büro von Handwerks- und SHK-Betrieben: Anfragen, Angebote, Termine, Rechnungen. Kostenloses 15-minütiges Erstgespräch.">
+  <title>Bürohelfer – Prozessautomatisierung für Handwerksbetriebe in Berlin</title>
+  <meta name="description" content="Max Otto richtet für Handwerks- und SHK-Betriebe Abläufe ein, die Anfragen, Angebote, Termine und Rechnungen vorbereiten – mit den Programmen, die schon im Einsatz sind.">
   <link rel="canonical" href="https://buerohelfer.com/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <meta property="og:title" content="Bürohelfer – Büroarbeit automatisieren">
-  <meta property="og:description" content="Weniger Zeit am Schreibtisch, mehr Zeit für Ihre Kunden. Kostenloses Erstgespräch in 15 Minuten.">
+  <meta property="og:title" content="Bürohelfer – Prozessautomatisierung für Handwerksbetriebe">
+  <meta property="og:description" content="Routinearbeit im Büro, sauber automatisiert. Sie behalten die Kontrolle.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://buerohelfer.com/">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
     <a class="logo" href="#">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1d4e89"/><path d="M9 16.5l4.5 4.5L23 11.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Bürohelfer
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1f4f7a"/><path d="M9 16.5l4.5 4.5L23 11.5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><b>Bürohelfer</b><small>Prozessautomatisierung</small></span>
     </a>
     <nav>
+      <a href="#beispiel">Beispiel</a>
       <a href="#leistungen">Leistungen</a>
-      <a href="#angebote">Angebote</a>
-      <a href="#ablauf">Ablauf</a>
+      <a href="#arbeitsweise">Arbeitsweise</a>
       <a href="#ueber-mich">Über mich</a>
-      <a class="btn small js-booking" href="https://calendar.app.google/YPcUi7GGmDrryeUG8" target="_blank" rel="noopener">Termin buchen</a>
+      <a class="btn small ghost js-booking" href="https://calendar.app.google/YPcUi7GGmDrryeUG8" target="_blank" rel="noopener"><span class="long">Gespräch vereinbaren</span><span class="short">Termin</span></a>
     </nav>
   </div>
 </header>
@@ -35,126 +36,169 @@
 
 <section class="hero">
   <div class="wrap">
-    <div class="eyebrow">Prozessautomatisierung für Handwerksbetriebe in Berlin</div>
-    <h1>Weniger Büroarbeit. Mehr Zeit für Ihre Kunden.</h1>
-    <p class="lead">Ich automatisiere die wiederkehrenden Aufgaben in Ihrem Büro, also Anfragen, Angebote, Termine und Rechnungen. Dabei arbeite ich mit den Programmen, die Sie schon nutzen.</p>
-    <a class="btn js-booking" href="https://calendar.app.google/YPcUi7GGmDrryeUG8" target="_blank" rel="noopener">Kostenloses Erstgespräch buchen</a>
-    <div class="note">15 Minuten · unverbindlich · per Telefon oder Video</div>
+    <div>
+      <div class="kicker">Handwerksbetriebe · Berlin</div>
+      <h1>Routinearbeit im Büro, <em>sauber automatisiert.</em></h1>
+      <p class="lead">Ich richte Abläufe ein, die Anfragen, Angebote, Termine und Rechnungen für Sie vorbereiten. Dafür nutze ich die Programme, die Sie schon haben. Was am Ende rausgeht, entscheiden weiterhin Sie.</p>
+      <div class="actions">
+        <a class="btn js-booking" href="https://calendar.app.google/YPcUi7GGmDrryeUG8" target="_blank" rel="noopener">Erstgespräch vereinbaren <span class="arrow">→</span></a>
+        <a class="textlink" href="#beispiel">Wie das aussieht</a>
+      </div>
+      <div class="fine">15 Minuten, per Telefon oder Video. Kostenlos und unverbindlich.</div>
+    </div>
+
+    <div class="flow" aria-label="Beispiel eines automatisierten Ablaufs">
+      <div class="flow-head"><span class="dots"><i></i><i></i><i></i></span><span>Beispielablauf</span></div>
+      <div class="flow-mail">
+        <div class="from"><span>Neue Anfrage über das Kontaktformular</span><span>18:42</span></div>
+        <div class="subj">Heizung ohne Funktion, Wohnung in Pankow</div>
+        <div class="snip">„Guten Abend, unsere Gastherme zeigt seit heute Nachmittag einen Fehler …“</div>
+      </div>
+      <ol>
+        <li><span class="st">✓</span><span class="label">Erfasst und als dringend markiert</span><span class="t">18:42</span></li>
+        <li><span class="st">✓</span><span class="label">Eingangsbestätigung an den Kunden</span><span class="t">18:43</span></li>
+        <li><span class="st">✓</span><span class="label">Terminvorschlag für morgen früh vorbereitet</span><span class="t">18:43</span></li>
+        <li class="wait"><span class="st"></span><span class="label"><b>Wartet auf Ihre Freigabe</b></span><span class="t">—</span></li>
+      </ol>
+      <div class="flow-foot">Vereinfachte Darstellung. Jeder Ablauf wird auf den Betrieb zugeschnitten.</div>
+    </div>
   </div>
 </section>
 
-<section id="leistungen">
+<section class="alt">
   <div class="wrap">
-    <h2>Was ich für Sie übernehme</h2>
-    <p class="sub">In vielen Betrieben gehen jeden Tag Stunden für Aufgaben drauf, die immer gleich ablaufen. Genau dort setze ich an.</p>
-    <div class="grid three">
-      <div class="card">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H5.2L4 17.5z"/><path d="M8 9h8M8 12h5"/></svg></div>
-        <h3>Anfragen sortieren</h3>
-        <p>Anfragen per Mail oder Formular werden automatisch erfasst, eingeordnet und landen gesammelt an einem Ort. So geht keine Anfrage mehr unter.</p>
+    <div class="kicker">Ausgangslage</div>
+    <h2 class="reveal">Kennen Sie das?</h2>
+    <p class="intro reveal">In vielen Betrieben läuft das Büro nebenher. Meist wird gut gearbeitet, aber die Zeit dafür reicht nie.</p>
+    <div class="pains reveal">
+      <div><span class="n">01</span><p>Anfragen kommen per Mail, Telefon und Formular, und abends sortiert sie jemand von Hand.</p></div>
+      <div><span class="n">02</span><p>Angebote werden am Wochenende geschrieben, weil unter der Woche keine Zeit bleibt.</p></div>
+      <div><span class="n">03</span><p>Offene Rechnungen fallen erst auf, wenn das Geld auf dem Konto fehlt.</p></div>
+    </div>
+    <p class="pains-close reveal">Kompliziert ist nichts davon, es kostet nur jeden Tag Zeit.</p>
+  </div>
+</section>
+
+<section id="beispiel">
+  <div class="wrap">
+    <div class="kicker">Ein Beispiel</div>
+    <h2 class="reveal">Von der Anfrage zum Angebot</h2>
+    <p class="intro reveal">So kann ein Ablauf aussehen, wenn die Routinearbeit im Hintergrund passiert. Sie steigen erst ein, wenn Ihre Entscheidung gefragt ist.</p>
+    <div class="timeline reveal">
+      <div><div class="dot">1</div><div><h3>Anfrage geht ein</h3><p>per Mail oder über das Formular auf Ihrer Website.</p></div></div>
+      <div><div class="dot">2</div><div><h3>Wird erfasst</h3><p>Kontakt, Anliegen und Dringlichkeit landen geordnet an einem Ort.</p></div></div>
+      <div><div class="dot">3</div><div><h3>Kunde bekommt Antwort</h3><p>Eine Eingangsbestätigung geht raus, auch nach Feierabend.</p></div></div>
+      <div><div class="dot">4</div><div><h3>Entwurf liegt bereit</h3><p>Angebot oder Terminvorschlag, vorbereitet nach Ihrer Vorlage.</p></div></div>
+      <div><div class="dot">5</div><div><h3>Sie prüfen und senden</h3><p>Ein kurzer Blick, eventuell eine Korrektur, und der Entwurf ist verschickt.</p></div></div>
+    </div>
+    <p class="timeline-note reveal">Welche Schritte sinnvoll sind, hängt von Ihrem Betrieb ab. Genau das klären wir im Erstgespräch.</p>
+  </div>
+</section>
+
+<section id="leistungen" class="alt">
+  <div class="wrap">
+    <div class="kicker">Leistungen</div>
+    <h2 class="reveal">Was sich automatisieren lässt</h2>
+    <p class="intro reveal">Ich nehme mir vor allem Aufgaben vor, die immer gleich ablaufen und trotzdem jede Woche Stunden kosten.</p>
+    <div class="areas reveal">
+      <div><h3>Anfragen</h3><p>Eingänge aus Mail und Formular sammeln, einordnen und beantworten, damit keine Anfrage liegen bleibt.</p></div>
+      <div><h3>Angebote</h3><p>Entwürfe aus den Angaben der Kunden erstellen, nach Ihren Vorlagen und Preisen.</p></div>
+      <div><h3>Termine</h3><p>Bestätigungen und Erinnerungen gehen automatisch an Kunden und Team.</p></div>
+      <div><h3>Rechnungen</h3><p>Offene Posten im Blick behalten und freundlich erinnern, wenn eine Zahlung ausbleibt.</p></div>
+      <div><h3>Dokumente</h3><p>Belege, Aufmaße und Fotos dem richtigen Auftrag zuordnen und ablegen.</p></div>
+      <div><h3>Und mehr</h3><p>Alles, was in Ihrem Büro regelmäßig nach demselben Muster passiert.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="arbeitsweise">
+  <div class="wrap">
+    <div class="kicker">Arbeitsweise</div>
+    <h2 class="reveal">Worauf Sie sich verlassen können</h2>
+    <p class="intro reveal">Eine Automatisierung muss im Alltag funktionieren und darf Ihnen nicht im Weg stehen.</p>
+    <div class="principles reveal">
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
+        <h3>Ihre Programme bleiben</h3>
+        <p>Ich baue auf dem auf, was Sie schon nutzen. Niemand muss ein neues System lernen.</p>
       </div>
-      <div class="card">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
-        <h3>Angebote vorbereiten</h3>
-        <p>Aus den Angaben der Kunden entstehen Angebotsentwürfe nach Ihrer Vorlage. Sie prüfen nur noch und schicken ab.</p>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+        <h3>Sie behalten die Kontrolle</h3>
+        <p>Wichtige Schritte gehen erst nach Ihrer Freigabe raus. Nichts passiert ohne Ihr Wissen.</p>
       </div>
-      <div class="card">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M8.5 15l2 2 4-4"/></svg></div>
-        <h3>Termine bestätigen</h3>
-        <p>Terminbestätigungen und Erinnerungen gehen automatisch an Ihre Kunden raus. Das spart Telefonate und vermeidet verpasste Termine.</p>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4V12H4zM10 20h4V8h-4zM16 20h4V4h-4z"/></svg>
+        <h3>Klein anfangen</h3>
+        <p>Wir starten mit dem Ablauf, der am meisten Zeit kostet. Weitere kommen dazu, wenn er sich bewährt hat.</p>
       </div>
-      <div class="card">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"/><path d="M9 7h6M9 11h6M9 15h3"/></svg></div>
-        <h3>Rechnungen im Blick</h3>
-        <p>Offene Rechnungen werden überwacht, und freundliche Zahlungserinnerungen gehen zum richtigen Zeitpunkt raus, ohne dass Sie daran denken müssen.</p>
-      </div>
-      <div class="card">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
-        <h3>Dokumente ablegen</h3>
-        <p>Belege, Aufmaße und Fotos werden automatisch dem richtigen Auftrag zugeordnet und sauber abgelegt.</p>
-      </div>
-      <div class="card">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-2.7-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0-1.1-2.7H3a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.1-2.7l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 2.7-1.1V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1.3z"/></svg></div>
-        <h3>Passend zu Ihrem Betrieb</h3>
-        <p>Ich baue keine Lösung von der Stange, sondern genau das, was in Ihrem Alltag wirklich Zeit spart.</p>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+        <h3>Datenschutz mitgedacht</h3>
+        <p>Kundendaten bleiben, wo immer möglich, in Ihren eigenen Konten. Die DSGVO gehört von Anfang an dazu.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="angebote" class="soft">
+<section class="alt">
   <div class="wrap">
-    <h2>Angebote</h2>
-    <p class="sub">Am Anfang steht immer ein kurzes Gespräch. Danach wissen Sie, was sich in Ihrem Betrieb lohnt, und entscheiden in Ruhe.</p>
-    <div class="grid two">
-      <div class="card offer featured">
-        <span class="tag">Kostenlos</span>
+    <div class="kicker">Zusammenarbeit</div>
+    <h2 class="reveal">Zwei Schritte, klare Entscheidungen</h2>
+    <p class="intro reveal">Es gibt kein Abo und kein Paket von der Stange. Sie entscheiden nach jedem Schritt, ob es weitergeht.</p>
+    <div class="together reveal">
+      <div>
+        <div class="step">Schritt 1</div>
         <h3>Erstgespräch</h3>
-        <p>Wir sprechen 15 Minuten über Ihren Büroalltag und darüber, wo am meisten Zeit verloren geht.</p>
+        <p>Wir sprechen über Ihren Büroalltag und darüber, wo am meisten Zeit verloren geht.</p>
         <ul>
           <li>15 Minuten per Telefon oder Video</li>
-          <li>Erste Einschätzung, was sich automatisieren lässt</li>
-          <li>Unverbindlich und ohne Verkaufsdruck</li>
+          <li>Eine erste ehrliche Einschätzung, auch wenn sie lautet, dass es sich nicht lohnt</li>
         </ul>
-        <div class="price">0 €</div>
-        <a class="btn js-booking" href="https://calendar.app.google/YPcUi7GGmDrryeUG8" target="_blank" rel="noopener">Termin auswählen</a>
+        <div class="meta">Kostenlos und unverbindlich</div>
       </div>
-      <div class="card offer">
-        <span class="tag">Nach dem Erstgespräch</span>
-        <h3>Umsetzung Automatisierung</h3>
-        <p>Ich richte die passenden Automatisierungen in Ihrem Betrieb ein, sodass sie im Alltag zuverlässig laufen.</p>
+      <div>
+        <div class="step">Schritt 2</div>
+        <h3>Umsetzung</h3>
+        <p>Wenn es passt, bekommen Sie einen konkreten Vorschlag mit klarem Preis. Erst nach Ihrer Zusage geht es los.</p>
         <ul>
           <li>Einrichtung mit Ihren vorhandenen Programmen</li>
-          <li>Test im echten Betrieb, bevor es live geht</li>
+          <li>Test im echten Betrieb, bevor etwas live geht</li>
           <li>Einweisung für Sie und Ihr Team</li>
           <li>Ansprechpartner auch nach der Einrichtung</li>
         </ul>
-        <div class="price">Preis auf Anfrage, transparent vor Beginn</div>
-        <a class="btn" href="#termin">Erst einmal sprechen</a>
+        <div class="meta">Preis nach dem Erstgespräch, festgelegt vor Beginn</div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="ablauf">
+<section id="ueber-mich">
   <div class="wrap">
-    <h2>So läuft es ab</h2>
-    <p class="sub">Drei Schritte, und Sie behalten bei jedem Schritt die Entscheidung.</p>
-    <div class="grid three steps">
-      <div class="card step">
-        <h3>Gespräch</h3>
-        <p>Im kostenlosen Erstgespräch schauen wir, wo im Büro am meisten Zeit liegen bleibt.</p>
-      </div>
-      <div class="card step">
-        <h3>Vorschlag</h3>
-        <p>Sie bekommen einen klaren Vorschlag, was ich umsetzen würde und was es kostet.</p>
-      </div>
-      <div class="card step">
-        <h3>Umsetzung</h3>
-        <p>Ich richte alles ein, teste es mit Ihnen und zeige Ihrem Team, wie es funktioniert.</p>
+    <div class="kicker">Über mich</div>
+    <div class="about reveal">
+      <div class="monogram" aria-hidden="true">MO</div>
+      <div>
+        <h2>Max Otto</h2>
+        <p>Ich helfe kleinen und mittleren Betrieben in Berlin, ihre Büroarbeit zu vereinfachen. Mein Schwerpunkt sind Handwerksbetriebe aus Sanitär, Heizung und Klima, in denen das Büro oft zwischen zwei Aufträgen erledigt wird.</p>
+        <p>Gute Automatisierung fällt kaum auf: Sie arbeitet im Hintergrund, macht wenig Arbeit und nimmt Ihnen Aufgaben ab, die ohnehin niemand gern erledigt.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="ueber-mich" class="soft">
-  <div class="wrap about">
-    <div class="avatar" aria-hidden="true">MO</div>
-    <div>
-      <h2>Über mich</h2>
-      <p>Ich bin Max Otto und helfe von Berlin aus kleinen und mittleren Betrieben dabei, ihre Büroarbeit zu vereinfachen. Mein Schwerpunkt sind Handwerksbetriebe aus Sanitär, Heizung und Klima, in denen das Büro oft nebenbei läuft.</p>
-      <p>Mir ist wichtig, dass Lösungen einfach bleiben, mit Ihren vorhandenen Programmen funktionieren und Ihnen im Alltag wirklich Arbeit abnehmen.</p>
+<section id="termin" class="alt">
+  <div class="wrap contact">
+    <div class="reveal">
+      <div class="kicker">Kontakt</div>
+      <h2>Lassen Sie uns 15 Minuten sprechen.</h2>
+      <p>Suchen Sie sich einen freien Termin aus. Im Gespräch finden wir heraus, ob und wo sich eine Automatisierung für Ihren Betrieb lohnt. Danach entscheiden Sie in Ruhe.</p>
     </div>
-  </div>
-</section>
-
-<section id="termin">
-  <div class="wrap">
-    <div class="cta">
-      <h2>Kostenloses Erstgespräch vereinbaren</h2>
-      <p>Wählen Sie einfach einen freien Termin aus. 15 Minuten genügen, um zu sehen, ob und wie ich Ihnen helfen kann.</p>
-      <a class="btn light js-booking" href="https://calendar.app.google/YPcUi7GGmDrryeUG8" target="_blank" rel="noopener">Termin auswählen</a>
-      <div class="alt">Lieber direkt? Telefon <a href="tel:+491604009845">0160 4009845</a> · E-Mail <a href="mailto:max.otto@buerohelfer.com">max.otto@buerohelfer.com</a></div>
+    <div class="contact-card reveal">
+      <div class="row"><span>Telefon</span><a href="tel:+491604009845">0160 4009845</a></div>
+      <div class="row"><span>E-Mail</span><a href="mailto:max.otto@buerohelfer.com">max.otto@buerohelfer.com</a></div>
+      <div class="row"><span>Standort</span><b>Berlin</b></div>
+      <a class="btn js-booking" href="https://calendar.app.google/YPcUi7GGmDrryeUG8" target="_blank" rel="noopener">Termin auswählen <span class="arrow">→</span></a>
     </div>
   </div>
 </section>
@@ -168,5 +212,15 @@
   </div>
 </footer>
 
+<script>
+  (function () {
+    var els = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    els.forEach(function (e) { io.observe(e); });
+  })();
+</script>
 </body>
 </html>
