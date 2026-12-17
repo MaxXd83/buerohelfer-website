@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://buerohelfer.com/sitemap.xml
+Sitemap: https://www.buerohelfer.com/sitemap.xml
